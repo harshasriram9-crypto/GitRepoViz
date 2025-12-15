@@ -1,0 +1,5 @@
+{
+  "name": "RepoLens",
+  "description": "A powerful GitHub repository visualization tool powered by Gemini AI. Visualize file structures, analyze codebase statistics, and get AI-driven insights.",
+  "requestFramePermissions": []
+}
